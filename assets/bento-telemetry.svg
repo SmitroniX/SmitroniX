@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 152" width="100%" role="img" aria-label="Engineering Telemetry Metrics">
+  
+    <g transform="translate(0, 0)">
+      <rect x="0.75" y="0.75" width="280.5" height="150.5" rx="14" fill="#0D111A" stroke="#1E293B" stroke-width="1.5"/>
+      <rect x="18" y="0.75" width="54" height="2.5" rx="1.25" fill="#FF4500"/>
+      <text x="260" y="58" text-anchor="end" font-family="'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif" font-size="48" font-weight="800" fill="#FF4500" fill-opacity="0.13">影</text>
+      <text x="20" y="46" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="0.5" fill="#F8FAFC">138 FPS</text>
+      <text x="20" y="70" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#FF4500">NATIVE ENGINE CORE</text>
+      <line x1="20" y1="84" x2="262" y2="84" stroke="#1E2636" stroke-width="1"/>
+      <text x="20" y="108" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">GL4ES + LWJGL3 ARM64 bridge</text>
+      <text x="20" y="128" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">&lt;8ms touch-to-photon pipeline</text>
+    </g>
+    <g transform="translate(306, 0)">
+      <rect x="0.75" y="0.75" width="280.5" height="150.5" rx="14" fill="#0D111A" stroke="#1E293B" stroke-width="1.5"/>
+      <rect x="18" y="0.75" width="54" height="2.5" rx="1.25" fill="#FF6A1A"/>
+      <text x="260" y="58" text-anchor="end" font-family="'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif" font-size="48" font-weight="800" fill="#FF6A1A" fill-opacity="0.13">迅</text>
+      <text x="20" y="46" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="0.5" fill="#F8FAFC">99.9%</text>
+      <text x="20" y="70" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#FF6A1A">CLOUD &amp; API UPTIME</text>
+      <line x1="20" y1="84" x2="262" y2="84" stroke="#1E2636" stroke-width="1"/>
+      <text x="20" y="108" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">&lt;150ms p95 Redis microservices</text>
+      <text x="20" y="128" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">50,000+ active users served</text>
+    </g>
+    <g transform="translate(612, 0)">
+      <rect x="0.75" y="0.75" width="280.5" height="150.5" rx="14" fill="#0D111A" stroke="#1E293B" stroke-width="1.5"/>
+      <rect x="18" y="0.75" width="54" height="2.5" rx="1.25" fill="#F5A623"/>
+      <text x="260" y="58" text-anchor="end" font-family="'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif" font-size="48" font-weight="800" fill="#F5A623" fill-opacity="0.13">守</text>
+      <text x="20" y="46" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="0.5" fill="#F8FAFC">#331386</text>
+      <text x="20" y="70" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#F5A623">HTB SQUAD CAPTAIN</text>
+      <line x1="20" y1="84" x2="262" y2="84" stroke="#1E2636" stroke-width="1"/>
+      <text x="20" y="108" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Founder of sudo Unknown CTF</text>
+      <text x="20" y="128" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">Binary Pwn • GLIBC Heap • AppSec</text>
+    </g>
+    <g transform="translate(918, 0)">
+      <rect x="0.75" y="0.75" width="280.5" height="150.5" rx="14" fill="#0D111A" stroke="#1E293B" stroke-width="1.5"/>
+      <rect x="18" y="0.75" width="54" height="2.5" rx="1.25" fill="#FF4500"/>
+      <text x="260" y="58" text-anchor="end" font-family="'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif" font-size="48" font-weight="800" fill="#FF4500" fill-opacity="0.13">語</text>
+      <text x="20" y="46" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="0.5" fill="#F8FAFC">8.65</text>
+      <text x="20" y="70" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#FF4500">ACADEMIC CGPA • RAIT</text>
+      <line x1="20" y1="84" x2="262" y2="84" stroke="#1E2636" stroke-width="1"/>
+      <text x="20" y="108" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">DY Patil University (2025–29)</text>
+      <text x="20" y="128" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">60+ open-source repositories</text>
+    </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="100%" role="img" aria-label="Engineering Chronicle and Experience Timeline">
+  <rect x="1" y="1" width="1198" height="354" rx="16" fill="#0B0F17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="32" y="1" width="96" height="3" rx="1.5" fill="#FF4500"/>
+  <text x="32" y="36" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="2.5" fill="#FF6A1A">CHRONICLE // EXPERIENCE &amp; ACADEMIC RECORD</text>
+  <text x="1168" y="36" text-anchor="end" font-family="'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif" font-size="18" font-weight="700" fill="#FF4500" fill-opacity="0.55">歴</text>
+  <line x1="32" y1="48" x2="1168" y2="48" stroke="#1E2636" stroke-width="1"/>
+  <!-- Vertical Timeline Spine -->
+  <line x1="156" y1="76" x2="156" y2="302" stroke="#263248" stroke-width="1.8" stroke-dasharray="4 4"/>
+  
+    <g transform="translate(0, 62)">
+      <!-- Timeline Node -->
+      <circle cx="156" cy="14" r="5.5" fill="#0B0F17" stroke="#FF4500" stroke-width="2.4"/>
+      <text x="134" y="18" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#FF4500">2026</text>
+      <!-- Role & Badge -->
+      <text x="180" y="17" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Web Development Intern · Naviotech Solution Pvt. Ltd.</text>
+      <rect x="1055" y="1" width="113" height="22" rx="6" fill="#FF4500" fill-opacity="0.13" stroke="#FF4500" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="1111.5" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#F8FAFC">ID: NTSCS2234</text>
+      <!-- Impact Summary -->
+      <text x="180" y="38" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Cut React 18/TS UI re-renders by 35%, reduced REST endpoint median latency by 28%, and hardened JWT + RBAC auth.</text>
+    </g>
+    <g transform="translate(0, 118)">
+      <!-- Timeline Node -->
+      <circle cx="156" cy="14" r="5.5" fill="#0B0F17" stroke="#FF6A1A" stroke-width="2.4"/>
+      <text x="134" y="18" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#FF6A1A">2024 — NOW</text>
+      <!-- Role & Badge -->
+      <text x="180" y="17" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Founder &amp; Team Captain · sudo Unknown (Hack The Box #331386)</text>
+      <rect x="1055" y="1" width="113" height="22" rx="6" fill="#FF6A1A" fill-opacity="0.13" stroke="#FF6A1A" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="1111.5" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#F8FAFC">OFFENSIVE SEC</text>
+      <!-- Impact Summary -->
+      <text x="180" y="38" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Captaining competitive CTF operations across Binary Pwn, GLIBC Heap, Reverse Engineering, Crypto &amp; Web AppSec.</text>
+    </g>
+    <g transform="translate(0, 174)">
+      <!-- Timeline Node -->
+      <circle cx="156" cy="14" r="5.5" fill="#0B0F17" stroke="#F5A623" stroke-width="2.4"/>
+      <text x="134" y="18" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#F5A623">2024 — 2025</text>
+      <!-- Role & Badge -->
+      <text x="180" y="17" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Plugin Developer &amp; JVM Optimizer · Hypixel Ecosystem</text>
+      <rect x="1040" y="1" width="128" height="22" rx="6" fill="#F5A623" fill-opacity="0.13" stroke="#F5A623" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="1104.0" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#F8FAFC">20.0 TPS LOCKED</text>
+      <!-- Impact Summary -->
+      <text x="180" y="38" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Profiled JVM GC &amp; Netty packet batching under heavy concurrency; engineered zero-copy anti-cheat telemetry pipelines.</text>
+    </g>
+    <g transform="translate(0, 230)">
+      <!-- Timeline Node -->
+      <circle cx="156" cy="14" r="5.5" fill="#0B0F17" stroke="#FF6A1A" stroke-width="2.4"/>
+      <text x="134" y="18" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#FF6A1A">2024 — 2025</text>
+      <!-- Role & Badge -->
+      <text x="180" y="17" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Freelance Systems Engineer · Distributed Cloud &amp; Automation</text>
+      <rect x="1076" y="1" width="92" height="22" rx="6" fill="#FF6A1A" fill-opacity="0.13" stroke="#FF6A1A" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="1122.0" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#F8FAFC">50K+ USERS</text>
+      <!-- Impact Summary -->
+      <text x="180" y="38" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Architected gateway-sharded automation clusters and resilient API aggregators on AWS EC2 + Redis at 99.9% uptime.</text>
+    </g>
+    <g transform="translate(0, 286)">
+      <!-- Timeline Node -->
+      <circle cx="156" cy="14" r="5.5" fill="#0B0F17" stroke="#FF4500" stroke-width="2.4"/>
+      <text x="134" y="18" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#FF4500">2025 — 2029</text>
+      <!-- Role & Badge -->
+      <text x="180" y="17" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">B.E. Computer Engineering &amp; Social Wing Lead · RAIT (DY Patil Univ.)</text>
+      <rect x="1084" y="1" width="84" height="22" rx="6" fill="#FF4500" fill-opacity="0.13" stroke="#FF4500" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="1126.0" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#F8FAFC">8.65 CGPA</text>
+      <!-- Impact Summary -->
+      <text x="180" y="38" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Maintaining 8.65 CGPA in Mumbai while leading campus engineering workshops, hackathons &amp; systems circles (2,500+ students).</text>
+    </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 204" width="100%" role="img" aria-label="Code With SmitroniX — 9 Live Runtimes">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#111723"/>
+    </linearGradient>
+    <radialGradient id="cglow" cx="92%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#FF6A1A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="588" height="202" rx="15" fill="url(#cbg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="588" height="202" rx="15" fill="url(#cglow)"/>
+  <rect x="24" y="1" width="72" height="3" rx="1.5" fill="#FF6A1A"/>
+
+  <!-- Watermark Kanji -->
+  <text x="560" y="112" text-anchor="end" font-family="'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif" font-size="78" font-weight="800" fill="#FF6A1A" fill-opacity="0.10">剣</text>
+
+  <!-- Top Category & Metric Pill -->
+  <text x="24" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#FF6A1A">DEV TOOLS // CLOUD IDE</text>
+  <rect x="434" y="17" width="132" height="24" rx="12" fill="#FF6A1A" fill-opacity="0.13" stroke="#FF6A1A" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="500.0" y="33" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#F8FAFC">9 Live Runtimes</text>
+
+  <!-- Project Title -->
+  <text x="24" y="72" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F8FAFC">Code With SmitroniX <tspan font-size="15" fill="#FF6A1A">↗</tspan></text>
+
+  <!-- Engineering Description -->
+  <text x="24" y="104" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Zero-setup browser IDE with a draggable Windows 11 virtual WM</text>
+  <text x="24" y="125" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">running live Java Swing/AWT GUIs + 1-click PDF lab exports.</text>
+
+  <line x1="24" y1="143" x2="566" y2="143" stroke="#1E2636" stroke-width="1"/>
+
+  <!-- Tech Stack Pills -->
+  
+      <rect x="24" y="156" width="59" height="24" rx="6" fill="#141B26" stroke="#243044" stroke-width="1"/>
+      <text x="53.5" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">React</text>
+      <rect x="91" y="156" width="96" height="24" rx="6" fill="#141B26" stroke="#243044" stroke-width="1"/>
+      <text x="139.0" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">TypeScript</text>
+      <rect x="195" y="156" width="96" height="24" rx="6" fill="#141B26" stroke="#243044" stroke-width="1"/>
+      <text x="243.0" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Virtual WM</text>
+      <rect x="299" y="156" width="81" height="24" rx="6" fill="#141B26" stroke="#243044" stroke-width="1"/>
+      <text x="339.5" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Java GUI</text>
+      <rect x="388" y="156" width="81" height="24" rx="6" fill="#141B26" stroke="#243044" stroke-width="1"/>
+      <text x="428.5" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Tailwind</text>
+</svg>

@@ -1,102 +1,92 @@
-<!-- ===================================================================== -->
-<!--        侍 SMITRONIX // CODE RONIN & SYSTEMS ARCHITECT PROFILE         -->
-<!-- ===================================================================== -->
-
-<div align="center">
-
 <a href="https://smitronix.tech">
-  <img src="./assets/hero-ronin.svg" width="100%" alt="Asmit Jogdand (SmitroniX) — Full-Stack Software Engineer, Native Systems Builder & Offensive Security Captain" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Asmit Jogdand (SmitroniX) — Software & Systems Engineer" src="./assets/header-dark.svg" width="100%" />
+  </picture>
 </a>
 
-<br/>
+<br />
 
-<!-- Unified Obsidian + Vermilion Command Bar -->
-<p>
-  <a href="https://smitronix.tech"><img src="https://img.shields.io/badge/PORTFOLIO-SMITRONIX.TECH-FF4500?style=for-the-badge&labelColor=0B0F17&logo=safari&logoColor=FF6A1A" alt="Portfolio — smitronix.tech" /></a>
-  <a href="https://www.linkedin.com/in/asmit-jogdand"><img src="https://img.shields.io/badge/LINKEDIN-ASMIT_JOGDAND-FF6A1A?style=for-the-badge&labelColor=0B0F17&logo=linkedin&logoColor=FF6A1A" alt="LinkedIn" /></a>
-  <a href="https://app.hackthebox.com/teams/overview/331386"><img src="https://img.shields.io/badge/HTB_CAPTAIN-SUDO_UNKNOWN-F5A623?style=for-the-badge&labelColor=0B0F17&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box — sudo Unknown #331386" /></a>
-  <a href="https://leetcode.com/u/SmitroniX/"><img src="https://img.shields.io/badge/LEETCODE-SMITRONIX-FF6A1A?style=for-the-badge&labelColor=0B0F17&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
-  <a href="mailto:jogdandasmit@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-FF4500?style=for-the-badge&labelColor=0B0F17&logo=gmail&logoColor=FF4500" alt="Email" /></a>
+<p align="left">
+  <a href="https://smitronix.tech"><strong>smitronix.tech</strong> ↗</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/asmit-jogdand">LinkedIn ↗</a> &nbsp;·&nbsp;
+  <a href="https://app.hackthebox.com/teams/overview/331386">Hack The Box #331386 ↗</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/SmitroniX/">LeetCode ↗</a> &nbsp;·&nbsp;
+  <a href="https://www.hackerrank.com/jogdandasmit">HackerRank ↗</a> &nbsp;·&nbsp;
+  <a href="https://smitronix.tech/resume.pdf">Resume (PDF) ↗</a> &nbsp;·&nbsp;
+  <a href="mailto:jogdandasmit@gmail.com">jogdandasmit@gmail.com</a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=SmitroniX&label=PROFILE+VIEWS&style=flat-square&color=FF4500&labelColor=0B0F17" alt="Profile Views" />
-  <a href="https://github.com/SmitroniX?tab=followers"><img src="https://img.shields.io/github/followers/SmitroniX?label=FOLLOWERS&style=flat-square&color=FF6A1A&labelColor=0B0F17" alt="Followers" /></a>
-  <a href="https://github.com/SmitroniX?tab=repositories"><img src="https://img.shields.io/github/stars/SmitroniX?label=TOTAL+STARS&style=flat-square&color=F5A623&labelColor=0B0F17" alt="GitHub Stars" /></a>
-  <a href="https://www.hackerrank.com/jogdandasmit"><img src="https://img.shields.io/badge/HACKERRANK-@JOGDANDASMIT-00EA64?style=flat-square&labelColor=0B0F17" alt="HackerRank" /></a>
-</p>
+I'm a Computer Engineering student at RAIT (DY Patil University, Mumbai) going by **SmitroniX** online. I spend most of my time writing native Android/C++ graphics bridges, Go & Kotlin networking tools, and full-stack TypeScript web apps — and I captain our Hack The Box team, **sudo Unknown** (`#331386`).
 
-<!-- 4-Column Engineering Telemetry HUD -->
-<img src="./assets/bento-telemetry.svg" width="100%" alt="Engineering Telemetry — 138 FPS Native Engine, 99.9% Cloud Uptime, HTB #331386 Captain, 8.65 CGPA" />
+---
 
-</div>
+### `01` — Selected Work
 
-<br/>
+| # | Project | What it does | Stack | Links |
+| :-: | :--- | :--- | :--- | :--- |
+| `01` | **[ShadowLauncher](https://github.com/SmitroniX/ShadowLauncher)** | Native Android ARM64 runtime for Java Edition using custom GL4ES & LWJGL3 bridges (`138 FPS`, `<8ms` touch) | `C/C++` · `Java 21` · `NDK` · `GL4ES` | [Source](https://github.com/SmitroniX/ShadowLauncher) |
+| `02` | **[AegisDNS](https://github.com/SmitroniX/AegisDNS)** | Encrypted DoH/DoT DNS resolver, CNAME-cloaking guard, per-app Android firewall & WireGuard/WARP stack (`98 tests`) | `Kotlin` · `Go` · `Python` · `WireGuard` | [Source](https://github.com/SmitroniX/AegisDNS) |
+| `03` | **[Code With SmitroniX](https://github.com/SmitroniX/Code-With-SmitroniX)** | Browser IDE running 9 languages plus draggable virtual windows for interactive Java Swing/AWT programs | `React` · `TypeScript` · `Java` · `Node.js` | [Source](https://github.com/SmitroniX/Code-With-SmitroniX) |
+| `04` | **[SmiTriX](https://github.com/SmitroniX/SmiTriX)** | Local-first gym & progressive overload tracker (`1,324` exercises) with WebAuthn passkeys and zero telemetry | `Flutter/Dart` · `React` · `WebAuthn` · `Docker` | [Source](https://github.com/SmitroniX/SmiTriX) |
+| `05` | **[DYPU Connect](https://github.com/SmitroniX/DYPU-Connect-Releases)** | Campus network, real-time WebSocket chat & student marketplace across Web, Android APK & Windows | `React` · `TypeScript` · `WebSockets` · `MongoDB` | [Releases](https://github.com/SmitroniX/DYPU-Connect-Releases) · [Live](https://dypu-connect.netlify.app) |
+| `06` | **[NovaPlex](https://github.com/SmitroniX/NovaPlex)** | Self-hosted media server and cinema PWA with adaptive 4K HLS transcoding & real-time HDR-to-SDR tonemapping | `React` · `TypeScript` · `Node.js` · `HLS` | [Source](https://github.com/SmitroniX/NovaPlex) |
+| `07` | **[Shadow_API](https://github.com/SmitroniX/shadow_api)** | Redis-cached media metadata aggregator with sliding-window rate limits & circuit breakers (`<20ms` warm) | `TypeScript` · `Express` · `Redis` | [Source](https://github.com/SmitroniX/shadow_api) · [Live](https://shadowapi-bice.vercel.app) |
+| `08` | **[GhostCLI](https://github.com/SmitroniX/GhostCLI)** | AEAD-encrypted local credential vault & profile switcher for AI coding and cloud CLIs (zero plaintext `.env`) | `Node.js` · `TypeScript` · `Crypto` · `Linux` | [Source](https://github.com/SmitroniX/GhostCLI) |
+| `09` | **[Anipixel](https://github.com/SmitroniX/anipixel) & [SmitCloud](https://github.com/SmitroniX/SmitCloud-Hosting)** | Ad-free streaming frontend (`98` Lighthouse) paired with idempotent bare-metal NGINX / Docker / Wings scripts | `TypeScript` · `Bash` · `Docker` · `NGINX` | [Anipixel](https://github.com/SmitroniX/anipixel) · [SmitCloud](https://github.com/SmitroniX/SmitCloud-Hosting) |
 
-## `⚔️` Flagship Engineering Arsenal
+---
 
-<div align="center">
+### `02` — Under the hood
 
-<p>
-  <a href="https://github.com/SmitroniX/ShadowLauncher"><img width="49%" src="./assets/card-shadowlauncher.svg" alt="ShadowLauncher — 138 FPS Native Android ARM64 Gaming Engine" /></a>
-  <a href="https://github.com/SmitroniX/Code-With-SmitroniX"><img width="49%" src="./assets/card-cloudide.svg" alt="Code With SmitroniX — 9-Runtime Browser Cloud IDE & Java Swing Virtual Desktop" /></a>
-</p>
+<a href="https://smitronix.tech/#architecture">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/schematics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/schematics-light.svg" />
+    <img alt="ShadowLauncher and AegisDNS system architecture schematics" src="./assets/schematics-dark.svg" width="100%" />
+  </picture>
+</a>
 
-<p>
-  <a href="https://github.com/SmitroniX/SmiTriX"><img width="49%" src="./assets/card-smitrix.svg" alt="SmiTriX PWA — Local-First Biometric WebAuthn Fitness Platform" /></a>
-  <a href="https://dypu-connect.netlify.app"><img width="49%" src="./assets/card-dypu.svg" alt="DYPU Connect — Real-Time Campus Social Network & P2P Marketplace" /></a>
-</p>
+---
 
-<p>
-  <a href="https://github.com/SmitroniX/shadow_api"><img width="49%" src="./assets/card-shadowapi.svg" alt="Shadow_API — High-Throughput Media Indexing Microservice with Redis Edge Caching" /></a>
-  <a href="https://github.com/SmitroniX/NovaPlex"><img width="49%" src="./assets/card-novaplex.svg" alt="NovaPlex — 4K UHD Liquid Glass Media Server & Cinema PWA" /></a>
-</p>
+### `03` — Stack
 
-</div>
-
-> **More Open-Source Systems & Live Deployments:**
-> [**`👻 GhostCLI`**](https://github.com/SmitroniX/GhostCLI) *(Unified AI & Dev Credential Vault)* · [**`☁️ SmitCloud Hosting`**](https://github.com/SmitroniX/SmitCloud-Hosting) *(Automated Pterodactyl Panel & Wings Ops)* · [**`🛡️ AegisDNS`**](https://github.com/SmitroniX/AegisDNS) *(Kotlin Android DNS Guard)* · [**`🚩 sudo Unknown`**](https://github.com/SmitroniX/sudo-unknown) *(HTB CTF Syndicate Portal)* · [**`🎬 Anipixel`**](https://github.com/SmitroniX/anipixel) *(Zero-Jank Streaming PWA)* · [**`📦 DYPU Releases`**](https://github.com/SmitroniX/DYPU-Connect-Releases) *(Android APK & Windows Desktop)* · [**`⚡ Shadow_API Live`**](https://shadowapi-bice.vercel.app)
-
-<br/>
-
-## `🏯` Disciplines & Technical Stack
-
-| Domain | Core Stack | Engineering Focus |
+| Area | Tools | Notes |
 | :--- | :--- | :--- |
-| **`語` Languages** | <img src="https://skillicons.dev/icons?i=java,ts,cpp,c,py,js,bash,dart,kotlin&theme=dark" height="34" alt="Languages" /> | **Java 21 LTS** (JVM tuning, Netty), **TypeScript**, **C/C++** (Android NDK & JNI bridges), **Python** & **Bash** |
-| **`画` Frontend & 3D** | <img src="https://skillicons.dev/icons?i=react,nextjs,threejs,tailwind,vite,html,css&theme=dark" height="34" alt="Frontend" /> | **React 19 / Next.js**, **Three.js / GLSL** custom particle shaders, offline **PWAs**, **WebAuthn** passkeys |
-| **`核` Backend & Systems** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,redis,mongodb,mysql,firebase&theme=dark" height="34" alt="Backend" /> | Low-latency **REST & WebSocket** sharding, **Redis** edge caching (`<20ms` warm hits), **GL4ES / LWJGL3** |
-| **`守` Cloud & OffSec** | <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,githubactions,cloudflare&theme=dark" height="34" alt="Cloud & Security" /> | **AWS EC2/S3**, **Docker Compose**, **CI/CD**, **Binary Pwn / GLIBC Heap**, Reverse Engineering & Web AppSec |
+| **Languages** | `TypeScript` · `Java 21` · `C / C++` · `Go` · `Kotlin` · `Python` · `Dart` · `Bash` | Daily work across JVM, native NDK, Go networking, and typed web apps. |
+| **Systems & Graphics** | `Android NDK` · `GL4ES` · `LWJGL3` · `OpenGL ES` · `tun2socks` · `WireGuard` · `Netty` | JNI bridges, packet-level Android `VpnService` firewalls, and GC tuning. |
+| **Web & Backend** | `React` · `Next.js` · `Node.js` · `Express` · `WebSockets` · `Redis` · `PostgreSQL` · `MongoDB` | Offline-first PWAs, WebAuthn passkeys, and low-latency cached APIs. |
+| **Security & Ops** | `GDB` · `Ghidra` · `Radare2` · `Burp Suite` · `Docker` · `NGINX` · `Linux` · `Cloudflare` · `AWS` | GLIBC heap/ROP CTF research, API hardening, and Linux automation. |
 
-<br/>
+---
 
-## `📜` Chronicle — Experience & Academic Record
+### `04` — Experience & Education
 
-<div align="center">
-  <img src="./assets/chronicle.svg" width="100%" alt="Chronicle — Naviotech Solution, sudo Unknown HTB Captain, Hypixel Ecosystem, Freelance Systems, RAIT DY Patil University" />
-</div>
+| Period | Role | Details |
+| :--- | :--- | :--- |
+| `Jun – Aug 2026` | **Web Development Intern** · Naviotech Solution Pvt. Ltd. | Cut redundant React 18 / TypeScript re-renders by `35%`, lowered median REST latency by `28%`, and hardened JWT/RBAC middleware. |
+| `Sep 2024 – Present` | **Founder & Captain** · [sudo Unknown](https://app.hackthebox.com/teams/overview/331386) (`HTB #331386`) | Lead collegiate Hack The Box team across binary pwn, reverse engineering, web security, crypto, and forensics. |
+| `Jan 2024 – Sep 2025` | **Plugin Developer & JVM Optimizer** · Hypixel Ecosystem | Profiled G1GC/ZGC pauses and Netty packet batching to hold locked `20.0 TPS` under peak multiplayer concurrency. |
+| `2024 – 2025` | **Freelance Systems Engineer** · Independent | Deployed gateway-sharded Node.js & Redis workloads (`50K+` users, `99.9%` uptime) and automated bare-metal Linux servers. |
+| `2025 – 2029` | **B.E. Computer Engineering** · RAIT, DY Patil University | `8.65 CGPA` (Sem 1: `8.80`, Sem 2: `8.50`) · Social Wing Lead organizing hackathons & Linux/cloud workshops. |
 
-<br/>
+---
 
-## `📡` Live GitHub Telemetry & Contribution Grid
+### `05` — Activity
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SmitroniX/SmitroniX/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SmitroniX/SmitroniX/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid" src="https://raw.githubusercontent.com/SmitroniX/SmitroniX/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
-<p>
-  <img width="49%" src="https://streak-stats.demolab.com?user=SmitroniX&theme=dark&background=0B0F17&ring=FF4500&fire=FF6A1A&currStreakLabel=FF6A1A&sideLabels=E2E8F0&dates=64748B&stroke=1E293B&border=1E293B&border_radius=14" alt="GitHub Commit Streak" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SmitroniX&theme=github_dark" alt="Repositories by Language" />
-</p>
-
-<p>
-  <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SmitroniX&theme=github_dark" alt="GitHub Contribution Overview" />
-</p>
-
-<p>
-  <img width="99%" src="https://raw.githubusercontent.com/SmitroniX/SmitroniX/output/github-contribution-grid-snake-dark.svg" alt="Contribution Grid Snake" />
-</p>
+<br />
 
 <a href="https://smitronix.tech">
-  <img src="./assets/footer-ronin.svg" width="100%" alt="Code with precision. Break boundaries. Ship systems that endure. — smitronix.tech" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Asmit Jogdand (@SmitroniX) — smitronix.tech" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
 </a>
-
-</div>

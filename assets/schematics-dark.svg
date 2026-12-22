@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-label="System architecture schematics for ShadowLauncher and AegisDNS">
+  <style>
+    @keyframes wireDash {
+      to { stroke-dashoffset: -24; }
+    }
+    @keyframes hop1 {
+      0% { transform: translateX(0px); opacity: 0; }
+      12% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translateX(36px); opacity: 0; }
+    }
+    .wire {
+      stroke-dasharray: 4 6;
+      animation: wireDash 1.15s linear infinite;
+    }
+    .pkt1 { animation: hop1 1.6s ease-in-out infinite; }
+    .pkt2 { animation: hop1 1.6s ease-in-out 0.45s infinite; }
+    .pkt3 { animation: hop1 1.6s ease-in-out 0.9s infinite; }
+    .pkt4 { animation: hop1 1.8s ease-in-out 0.2s infinite; }
+    .pkt5 { animation: hop1 1.8s ease-in-out 0.7s infinite; }
+    .pkt6 { animation: hop1 1.8s ease-in-out 1.2s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .wire, .pkt1, .pkt2, .pkt3, .pkt4, .pkt5, .pkt6 { animation: none; }
+    }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="959" height="371" rx="4" fill="#0B0B0A" stroke="rgba(241,239,234,0.13)" />
+
+  <!-- PIPELINE 01: SHADOWLAUNCHER -->
+  <text x="28" y="34" fill="#E0522F" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">01 · SHADOWLAUNCHER</text>
+  <text x="190" y="34" fill="#9A968E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">ARM64 Android C/C++ graphics bridge (GL4ES + LWJGL3)</text>
+  <text x="932" y="34" text-anchor="end" fill="#F1EFEA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">138 FPS · &lt;8ms touch</text>
+
+  <!-- Wires Row 1 -->
+  <g>
+    <line x1="224" y1="102" x2="260" y2="102" stroke="rgba(241,239,234,0.13)" stroke-width="1.2" />
+    <line class="wire" x1="224" y1="102" x2="260" y2="102" stroke="#E0522F" stroke-width="1.2" />
+    <circle class="pkt1" cx="224" cy="102" r="2.8" fill="#E0522F" />
+
+    <line x1="456" y1="102" x2="492" y2="102" stroke="rgba(241,239,234,0.13)" stroke-width="1.2" />
+    <line class="wire" x1="456" y1="102" x2="492" y2="102" stroke="#64615A" stroke-width="1.2" />
+    <circle class="pkt2" cx="456" cy="102" r="2.8" fill="#E0522F" />
+
+    <line x1="688" y1="102" x2="724" y2="102" stroke="rgba(241,239,234,0.13)" stroke-width="1.2" />
+    <line class="wire" x1="688" y1="102" x2="724" y2="102" stroke="#64615A" stroke-width="1.2" />
+    <circle class="pkt3" cx="688" cy="102" r="2.8" fill="#E0522F" />
+  </g>
+
+  <!-- Nodes Row 1 -->
+  <g>
+    <rect x="28" y="52" width="196" height="100" rx="2" fill="#131311" stroke="#E0522F" stroke-width="1.1" />
+    <text x="42" y="74" fill="#E0522F" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">STAGE 01</text>
+    <circle cx="208" cy="70" r="3" fill="#E0522F" />
+    <text x="42" y="102" fill="#F1EFEA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Raw Touch RingBuf</text>
+    <text x="42" y="120" fill="#9A968E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">Lock-free NDK dispatch</text>
+    <text x="42" y="139" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">C++ / MotionEvent</text>
+
+    <rect x="260" y="52" width="196" height="100" rx="2" fill="#131311" stroke="rgba(241,239,234,0.13)" />
+    <text x="274" y="74" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">STAGE 02</text>
+    <text x="274" y="102" fill="#F1EFEA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Embedded Java 21</text>
+    <text x="274" y="120" fill="#9A968E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">LWJGL3 + heap guards</text>
+    <text x="274" y="139" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">JVM / ZGC &amp; G1GC</text>
+
+    <rect x="492" y="52" width="196" height="100" rx="2" fill="#131311" stroke="rgba(241,239,234,0.13)" />
+    <text x="506" y="74" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">STAGE 03</text>
+    <text x="506" y="102" fill="#F1EFEA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">GL4ES Translator</text>
+    <text x="506" y="120" fill="#9A968E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">Desktop GLSL -&gt; GLES 3.2</text>
+    <text x="506" y="139" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">C / OpenGL ES</text>
+
+    <rect x="724" y="52" width="208" height="100" rx="2" fill="#131311" stroke="rgba(241,239,234,0.13)" />
+    <text x="738" y="74" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">STAGE 04</text>
+    <text x="738" y="102" fill="#F1EFEA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">SurfaceFlinger GPU</text>
+    <text x="738" y="120" fill="#9A968E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">120Hz / 138 FPS pacing</text>
+    <text x="738" y="139" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">EGL / ARM64 Silicon</text>
+  </g>
+
+  <!-- Mid Divider -->
+  <line x1="28" y1="184" x2="932" y2="184" stroke="rgba(241,239,234,0.13)" stroke-width="1" />
+
+  <!-- PIPELINE 02: AEGISDNS -->
+  <text x="28" y="216" fill="#E0522F" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">02 · AEGISDNS</text>
+  <text x="150" y="216" fill="#9A968E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Android VpnService firewall + DoH/DoT wire engine + Go firestack</text>
+  <text x="932" y="216" text-anchor="end" fill="#F1EFEA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">98 tests · 12 WARP regions</text>
+
+  <!-- Wires Row 2 -->
+  <g>
+    <line x1="224" y1="286" x2="260" y2="286" stroke="rgba(241,239,234,0.13)" stroke-width="1.2" />
+    <line class="wire" x1="224" y1="286" x2="260" y2="286" stroke="#64615A" stroke-width="1.2" />
+    <circle class="pkt4" cx="224" cy="286" r="2.8" fill="#E0522F" />
+
+    <line x1="456" y1="286" x2="492" y2="286" stroke="rgba(241,239,234,0.13)" stroke-width="1.2" />
+    <line class="wire" x1="456" y1="286" x2="492" y2="286" stroke="#E0522F" stroke-width="1.2" />
+    <circle class="pkt5" cx="456" cy="286" r="2.8" fill="#E0522F" />
+
+    <line x1="688" y1="286" x2="724" y2="286" stroke="rgba(241,239,234,0.13)" stroke-width="1.2" />
+    <line class="wire" x1="688" y1="286" x2="724" y2="286" stroke="#64615A" stroke-width="1.2" />
+    <circle class="pkt6" cx="688" cy="286" r="2.8" fill="#E0522F" />
+  </g>
+
+  <!-- Nodes Row 2 -->
+  <g>
+    <rect x="28" y="236" width="196" height="100" rx="2" fill="#131311" stroke="rgba(241,239,234,0.13)" />
+    <text x="42" y="258" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">STAGE 01</text>
+    <text x="42" y="286" fill="#F1EFEA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">VpnService TUN</text>
+    <text x="42" y="304" fill="#9A968E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">Per-UID rules &amp; lockdown</text>
+    <text x="42" y="323" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Kotlin / Android SDK 34</text>
+
+    <rect x="260" y="236" width="196" height="100" rx="2" fill="#131311" stroke="#E0522F" stroke-width="1.1" />
+    <text x="274" y="258" fill="#E0522F" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">STAGE 02</text>
+    <circle cx="440" cy="254" r="3" fill="#E0522F" />
+    <text x="274" y="286" fill="#F1EFEA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">DNS Wire Engine</text>
+    <text x="274" y="304" fill="#9A968E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">DoH / DoT + CNAME check</text>
+    <text x="274" y="323" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Python / RFC 1035</text>
+
+    <rect x="492" y="236" width="196" height="100" rx="2" fill="#131311" stroke="rgba(241,239,234,0.13)" />
+    <text x="506" y="258" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">STAGE 03</text>
+    <text x="506" y="286" fill="#F1EFEA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Go Firestack</text>
+    <text x="506" y="304" fill="#9A968E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">tun2socks &amp; SOCKS5 IPv6</text>
+    <text x="506" y="323" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Go 1.22 / netstack</text>
+
+    <rect x="724" y="236" width="208" height="100" rx="2" fill="#131311" stroke="rgba(241,239,234,0.13)" />
+    <text x="738" y="258" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">STAGE 04</text>
+    <text x="738" y="286" fill="#F1EFEA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">WireGuard / WARP</text>
+    <text x="738" y="304" fill="#9A968E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">Curve25519 + ClientID</text>
+    <text x="738" y="323" fill="#64615A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">RFC 7748 / Cloudflare</text>
+  </g>
+</svg>
